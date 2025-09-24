@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+</head>
+<body style="background-color:#f8fafc; font-family:Arial, sans-serif; color:#333;">
+
+    <!-- COSA DE ARRIBA -->
+    <header align="center" style="background:linear-gradient(90deg,#4facfe,#00f2fe); color:white; padding:20px; border-radius:0 0 15px 15px;">
+        <h1 style="margin:0; font-size:2rem;">Currículum</h1>
+        
+        <nav>
+            <table align="center" style="margin-top:10px;">
+                <tr>
+                    <td><a href="#perfil" style="text-decoration:none; color:white; font-weight:bold; padding:8px; transition:0.3s;">Inicio</a></td>
+                    <td><a href="#experiencia" style="text-decoration:none; color:white; font-weight:bold; padding:8px; transition:0.3s;">Experiencia</a></td>
+                    <td><a href="#contacto" style="text-decoration:none; color:white; font-weight:bold; padding:8px; transition:0.3s;">Contacto</a></td>
+                </tr>
+            </table>
+        </nav>
+    </header>   
+
+    <hr style="margin:25px auto; width:70%; border:1px solid #ddd;">
+
+    <table width="70%" align="center" style="background:white; padding:20px; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.08);">
+        <tr>
+            <td>
+
+                <main>
+
+                    <table width="100%" style="vertical-align:top;">
+                        <tr>
+                            <!-- PERFIL -->
+                            <td width="50%" id="perfil" align="center" style="padding:20px;">
+                                <section>
+                                    <img src="images/Yo.jpg" alt="Mi foto de perfil" width="140" style="border-radius:50%; border:2px solid #4facfe; box-shadow:0 0 6px rgba(0,0,0,0.1);">
+                                    <h2 style="color:#0077cc; margin-top:10px;">Héctor Jarque García</h2>
+                                    <p>Segundo año de <strong>DAW</strong> (Desarrollo de Aplicaciones Web)</p>
+                                </section>
+                            </td>
+        
+                            <!-- EXPERIENCIA -->
+                            <td width="50%" id="experiencia" style="padding:20px;">
+                                <section>
+                                    <h1 style="color:#0077cc; margin-bottom:15px;">Experiencia laboral</h1>
+
+                                    <article>
+                                        <h2 style="margin-bottom:8px;">Prácticas de 1º de DAW</h2>
+                                        <ul style="margin-left:18px;">
+                                            <li>Desarrollo de aplicaciones web con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong></li>
+                                            <li>Programación backend en <strong>Java</strong></li>
+                                            <li>Experiencia en otras tecnologías como <strong>SQL</strong>, <strong>MongoDB</strong> o <strong>Python</strong></li>
+                                        </ul>
+                                    </article>
+
+                                    <hr style="margin:15px 0; border:0; border-top:1px solid #eee;">
+
+                                    <article>
+                                        <h2 style="margin-bottom:8px;">Federació de Triatló de la Comunitat Valenciana (FTCV)</h2>
+                                        <ul style="margin-left:18px;">
+                                            <li>Atención al público durante eventos</li>
+                                            <li>Logística y montaje de circuitos</li>
+                                            <li>Gestión de ventas de chips y alimentos</li>
+                                        </ul>
+                                    </article>
+                                </section>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <hr style="margin:25px 0; border:0; border-top:1px solid #ddd;">
+
+                    <!-- REDES SOCIALES -->
+                    <section id="social" align="center" style="margin-bottom:20px;">
+                        <h2 style="color:#0077cc; margin-bottom:8px;">Mis redes sociales</h2>
+                        <p>
+                            <a href="https://es.linkedin.com/in/hector-jarque-developer" style="text-decoration:none; color:#0077cc; font-weight:bold; transition:0.3s;">
+                                <img src="images/Linkedin.png" alt="LinkedIn" width="22" style="vertical-align:middle; margin-right:5px;"> LinkedIn
+                            </a>
+                            &nbsp; | &nbsp;
+                            <a href="https://github.com/HectorJarque" style="text-decoration:none; color:#0077cc; font-weight:bold; transition:0.3s;">
+                                <img src="images/Github.png" alt="GitHub" width="22" style="vertical-align:middle; margin-right:5px;"> GitHub
+                            </a>
+                        </p>
+                    </section>
+
+                </main>
+
+                <hr style="margin:25px 0; border:0; border-top:1px solid #ddd;">
+
+                <!-- CONTACTO Y EL MENSAJE -->
+                <footer id="contacto" align="center" style="background:#e6f2ff; color:#333; padding:25px; border-radius:15px;">
+                    <h2 style="margin-bottom:10px; color:#0077cc;">Contacto</h2>
+                    <address style="margin-bottom:15px; font-style:normal;">
+                        +34 661 548 454<br>
+                        <a href="mailto:curriculum@practica.com" style="color:#0056b3; text-decoration:none;">curriculum@practica.com</a>
+                    </address>
+            
+                    <form action="mailto:curriculum@practica.com" style="max-width:320px; margin:auto; text-align:left; font-size:0.9rem;">
+                        <p>
+                            <label for="nombre">Tu nombre:</label><br>
+                            <input type="text" id="nombre" name="nombre" placeholder="Nombre" required style="width:100%; padding:6px; border-radius:5px; border:1px solid #ccc; font-size:0.9rem;">
+                        </p>
+
+                        <p>
+                            <label for="email">Tu email:</label><br>
+                            <input type="email" id="email" name="email" placeholder="Email" required style="width:100%; padding:6px; border-radius:5px; border:1px solid #ccc; font-size:0.9rem;">
+                        </p>
+
+                        <p>
+                            <label for="mensaje">Tu mensaje:</label><br>
+                            <textarea id="mensaje" name="mensaje" rows="4" cols="30" placeholder="Mensaje" required style="width:100%; padding:6px; border-radius:5px; border:1px solid #ccc; font-size:0.9rem; resize:none;"></textarea>
+                        </p>
+
+                        <p align="center">
+                            <button type="submit" style="background:#4facfe; color:white; border:none; padding:8px 16px; border-radius:6px; font-weight:bold; cursor:pointer; transition:0.3s;">Enviar mensaje</button>
+                        </p>
+                    </form>
+                </footer>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
